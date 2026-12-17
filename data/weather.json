@@ -5,33 +5,33 @@
   },
   "weather": [
     {
-      "id": 801,
-      "main": "Clouds",
-      "description": "few clouds",
-      "icon": "02d"
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": -4,
-    "feels_like": -4,
-    "temp_min": -6.49,
-    "temp_max": -3.77,
-    "pressure": 1028,
-    "humidity": 81,
-    "sea_level": 1028,
-    "grnd_level": 908
+    "temp": 2.84,
+    "feels_like": 2.84,
+    "temp_min": 2.36,
+    "temp_max": 2.89,
+    "pressure": 1027,
+    "humidity": 58,
+    "sea_level": 1027,
+    "grnd_level": 907
   },
   "visibility": 10000,
   "wind": {
-    "speed": 0.53,
-    "deg": 1,
-    "gust": 1.58
+    "speed": 0.45,
+    "deg": 308,
+    "gust": 0.45
   },
   "clouds": {
-    "all": 16
+    "all": 5
   },
-  "dt": 1797484491,
+  "dt": 1797511063,
   "sys": {
     "type": 2,
     "id": 267643,
@@ -43,5 +43,5 @@
   "id": 323786,
   "name": "Ankara",
   "cod": 200,
-  "_last_updated_utc": "2026-12-17T05:14:51.880Z"
+  "_last_updated_utc": "2026-12-17T12:40:25.467Z"
 }
