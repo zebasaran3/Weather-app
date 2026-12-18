@@ -8,30 +8,30 @@
       "id": 800,
       "main": "Clear",
       "description": "clear sky",
-      "icon": "01n"
+      "icon": "01d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": -2.89,
-    "feels_like": -2.89,
-    "temp_min": -6.49,
-    "temp_max": -2.66,
-    "pressure": 1031,
-    "humidity": 86,
-    "sea_level": 1031,
+    "temp": 4.51,
+    "feels_like": 4.51,
+    "temp_min": 4.02,
+    "temp_max": 4.56,
+    "pressure": 1029,
+    "humidity": 58,
+    "sea_level": 1029,
     "grnd_level": 910
   },
   "visibility": 10000,
   "wind": {
-    "speed": 0.13,
-    "deg": 45,
-    "gust": 1.11
+    "speed": 0.68,
+    "deg": 214,
+    "gust": 2.85
   },
   "clouds": {
     "all": 0
   },
-  "dt": 1797568826,
+  "dt": 1797596217,
   "sys": {
     "type": 2,
     "id": 267643,
@@ -43,5 +43,5 @@
   "id": 323786,
   "name": "Ankara",
   "cod": 200,
-  "_last_updated_utc": "2026-12-18T04:41:42.194Z"
+  "_last_updated_utc": "2026-12-18T12:16:57.819Z"
 }
